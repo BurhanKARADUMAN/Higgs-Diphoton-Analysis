@@ -1,3 +1,9 @@
 *.root
 plots/
 tmva_output/
+
+# ROOT ACLiC build artifacts
+*_C.d
+*_C.so
+*_ACLiC_dict_rdict.pcm
+abort
